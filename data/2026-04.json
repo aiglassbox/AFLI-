@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "slug": "2026-04",
+    "month": "April",
+    "year": 2026,
+    "fullTitle": "The April Marketing Report",
+    "publishedAt": "2026-05-01",
+    "coverTagline": "Promises In Action"
+  },
+  "socialPerformance": {
+    "platforms": [
+      { "platform": "Facebook",  "followers": 119119, "netChange": -13 },
+      { "platform": "Instagram", "followers": 13986,  "netChange": 8 },
+      { "platform": "LinkedIn",  "followers": 57852,  "netChange": 35 },
+      { "platform": "YouTube",   "followers": 20900,  "netChange": 12 }
+    ],
+    "views": { "value": 5000000, "label": "Views over Facebook, Instagram & YouTube" },
+    "metroSplit": [
+      { "city": "Mumbai",    "sharePct": 5.2 },
+      { "city": "Kolkata",   "sharePct": 3.1 },
+      { "city": "Delhi",     "sharePct": 3.0 },
+      { "city": "Bangalore", "sharePct": 2.0 }
+    ],
+    "commentary": {
+      "headline": "LinkedIn Leads Growth Momentum; Instagram Stable, Facebook Needs Strategic Reset",
+      "youtube": "YouTube showed steady growth in April, with consistent gains in followers indicating stable content engagement and a reliable audience base.",
+      "fbIgLinkedIn": "Facebook saw a decline in followers during the period, suggesting reduced traction and the need for a strategic reset. Instagram remained stable with marginal growth, reflecting consistent audience interest. LinkedIn continued its upward momentum, emerging as the strongest growth driver."
+    }
+  },
+  "calendar": {
+    "categories": [
+      { "id": "awareness", "label": "Awareness Topical",   "color": "#E8B4C8" },
+      { "id": "hygiene",   "label": "Hygiene Posts",       "color": "#F5D9D2" },
+      { "id": "product",   "label": "Product Campaigns",   "color": "#A8D5E8" },
+      { "id": "campaign",  "label": "Campaign Topicals",   "color": "#B8DBC0" },
+      { "id": "thought",   "label": "Thought Leadership",  "color": "#5B3F8E" },
+      { "id": "cultural",  "label": "Cultural Topical",    "color": "#8B2A2A" }
+    ],
+    "planned": [
+      { "date": "2026-04-01", "categoryId": "thought",   "title": "Jude New Financial Year Thoughts", "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-03", "categoryId": "cultural",  "title": "Good Friday",                       "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-05", "categoryId": "cultural",  "title": "Happy Easter",                      "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-07", "categoryId": "awareness", "title": "World Health Day",                  "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-09", "categoryId": "hygiene",   "title": "HO Creative",                        "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-10", "categoryId": "product",   "title": "Friday — Product Know Hows",         "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-14", "categoryId": "cultural",  "title": "Baisakhi",                            "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-15", "categoryId": "cultural",  "title": "Happy Vishu",                         "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-17", "categoryId": "campaign",  "title": "New Campaign",                        "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-22", "categoryId": "awareness", "title": "World Earth Day",                     "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-24", "categoryId": "product",   "title": "Friday Product Know Hows — Tax Planning Season", "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-28", "categoryId": "hygiene",   "title": "HO Creative",                          "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-30", "categoryId": "thought",   "title": "Agent POV: What Customers Are Promising This Year", "platforms": ["facebook","instagram","linkedin"] }
+    ],
+    "deployed": [
+      { "date": "2026-04-03", "categoryId": "cultural",  "title": "Good Friday",       "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-05", "categoryId": "cultural",  "title": "Happy Easter",      "platforms": [] },
+      { "date": "2026-04-07", "categoryId": "awareness", "title": "World Health Day",  "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-14", "categoryId": "cultural",  "title": "Baisakhi",          "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-15", "categoryId": "cultural",  "title": "Happy Vishu",       "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-04-22", "categoryId": "awareness", "title": "World Earth Day",   "platforms": ["facebook","instagram","linkedin"] }
+    ]
+  },
+  "internalComms": [
+    { "title": "AFLI Digital Media Plan", "subtitle": "Internal media plan deck", "description": "Two views: what you have asked for vs what Glassbox prefers." },
+    { "title": "Promise Breakdown Carousel", "subtitle": "Internal carousel", "description": "Breakdown of the Promise framework for internal audiences." },
+    { "title": "Promise Checklist Carousel", "subtitle": "Internal carousel", "description": "Operational checklist for delivering on the Promise." },
+    { "title": "IPL Creatives", "subtitle": "Internal IPL-themed creatives", "description": "Cricket-tie-in assets for the IPL window." }
+  ],
+  "competitorBenchmark": {
+    "facebook": [
+      { "name": "PNB MetLife",            "followers": 1000000, "pageLikes": 1000000, "pageLikesChange": 2000, "contentCount": 16, "tier": "leader" },
+      { "name": "Tata AIA Life",          "followers": 509000,  "pageLikes": 489000,  "pageLikesChange": 198,  "contentCount": 26, "tier": "strong" },
+      { "name": "Kotak Life Insurance",   "followers": 346700,  "pageLikes": 346000,  "pageLikesChange": 78,   "contentCount": 19, "tier": "mid" },
+      { "name": "Aditya Birla Capital",   "followers": 133000,  "pageLikes": 132000,  "pageLikesChange": 51,   "contentCount": 0,  "tier": "weak" },
+      { "name": "Ageas Federal",          "followers": 119200,  "pageLikes": 119000,  "pageLikesChange": 6,    "contentCount": 8,  "tier": "lagging" }
+    ],
+    "instagram": [
+      { "name": "Tata AIA Life",          "followers": 146000, "followerChange": 2400, "contentCount": 35, "tier": "leader" },
+      { "name": "Kotak Life Insurance",   "followers": 135000, "followerChange": 897,  "contentCount": 25, "tier": "strong" },
+      { "name": "Aditya Birla Capital",   "followers": 45000,  "followerChange": -124, "contentCount": 12, "tier": "mid" },
+      { "name": "PNB MetLife",            "followers": 25000,  "followerChange": 1000, "contentCount": 16, "tier": "weak" },
+      { "name": "Ageas Federal",          "followers": 13600,  "followerChange": 288,  "contentCount": 9,  "tier": "lagging" }
+    ],
+    "linkedinYoutube": [
+      { "name": "Tata AIA Life",        "linkedinSubs": 226000, "youtubeSubs": 41800, "tier": "leader" },
+      { "name": "Kotak Life Insurance", "linkedinSubs": 244000, "youtubeSubs": 33400, "tier": "strong" },
+      { "name": "Aditya Birla Capital", "linkedinSubs": 154000, "youtubeSubs": 6450,  "tier": "mid" },
+      { "name": "PNB MetLife",          "linkedinSubs": 116000, "youtubeSubs": 15900, "tier": "weak" },
+      { "name": "Ageas Federal",        "linkedinSubs": 58000,  "youtubeSubs": 20900, "tier": "lagging" }
+    ]
+  },
+  "competitorHighlights": [
+    {
+      "tier": "Leaders Defining the Category",
+      "tierColor": "#5B3F8E",
+      "summary": "LIC highlights companionship with Jeevan Utsav Plan, ICICI Prudential frames responsibility as love and celebrates its 25 years, Bajaj Allianz Life simplifies insurance for Care Plus Rider Plan, while SBI Life gives a message of \"Securing your family's future frees you to chase your own dreams, guilt-free\".",
+      "items": [
+        { "brand": "LIC Life Insurance",     "hashtag": "#Jeevanutsav",                  "likes": 728,   "comments": 26, "views": 88500 },
+        { "brand": "ICICI Prudential",       "hashtag": "25 years of ICICI Prulife / #Zimmedarilageypyaari", "likes": 880, "comments": 5, "views": 3400000 },
+        { "brand": "Bajaj Life",             "hashtag": "Bajaj Life Care Plus Rider #Lifegoalsdone", "likes": 4266, "comments": 7, "views": 5700000 },
+        { "brand": "SBI Life Insurance",     "hashtag": "Apne liye, apno ke liye Brand Film", "likes": 399, "comments": 5, "views": 15900 }
+      ]
+    },
+    {
+      "tier": "Leaders in Consumer Minds",
+      "tierColor": "#7DC4E8",
+      "summary": "HDFC Life drives relatability through everyday storytelling featuring KKR players, Generali simplifies awareness by collaborating with an influencer, Aditya Birla Sun Life engages via contests, while Star Union Dai-ichi leverages cultural moments for emotional resonance.",
+      "items": [
+        { "brand": "HDFC Life",             "hashtag": "#Kalkaplan",                "likes": 11900, "comments": 120, "views": 276000 },
+        { "brand": "Generali Central",      "hashtag": "#Insurancematters",         "likes": 515,   "comments": 49,  "views": 44800 },
+        { "brand": "Aditya Birla Sun Life", "hashtag": "#Yehakelahikaafihai",       "likes": 26300, "comments": 395, "views": 499000 },
+        { "brand": "Star Union Dai-ichi",   "hashtag": "Vishu, Bihu, Poila Baisakh, Baisakhi", "likes": 79, "comments": 17, "views": 6239 }
+      ]
+    },
+    {
+      "tier": "Our Playground of Four",
+      "tierColor": "#3D2B5E",
+      "summary": "Axis Max Life Insurance builds trust through cause-led messaging, Tata AIA drives engagement via interactive formats, Kotak Life leverages RCB-led association by capturing RCB's fanbase, while PNB MetLife simplifies retirement with clear, benefit-led communication.",
+      "items": [
+        { "brand": "Axis Max Life", "hashtag": "World Health Day — #Bharosatumho",                       "likes": 141, "comments": 75, "views": 23000 },
+        { "brand": "Tata AIA",      "hashtag": "#Sutaibilitytest",                                       "likes": 6000, "comments": 8, "views": 1300000 },
+        { "brand": "Kotak Life",    "hashtag": "Kotak X RCB — #HauslaBarkarar, Jeetenge ek aur baar",    "likes": 86000, "comments": 29, "views": 1800000 },
+        { "brand": "PNB MetLife",   "hashtag": "#PNB Retirement Plan",                                   "likes": 77, "comments": 10, "views": 16300 }
+      ]
+    },
+    {
+      "tier": "Category Players to Consider",
+      "tierColor": "#F47B20",
+      "summary": "IndiaFirst Insurance drives relatability through everyday responsibility, Canara HSBC taps into health-led optimism (celebrating Health Day at their office), Shriram Life builds trust with simple benefit-led messaging, while Aviva Life Insurance sharpens focus on product value.",
+      "items": [
+        { "brand": "IndiaFirst Insurance", "hashtag": "#Zimmadariyanhumsebaatein / #Halkalagega", "likes": 72,  "comments": 0, "views": 2000 },
+        { "brand": "Canara HSBC",          "hashtag": "#Worldhealthday",                           "likes": 248, "comments": 2, "views": 169000 },
+        { "brand": "Shriram Life",         "hashtag": "#ZarooratJaisiPolicyVaisi",                "likes": 135, "comments": 3, "views": 8000 },
+        { "brand": "Aviva Life",           "hashtag": "#Smartmonthlyincomeplan",                  "likes": 969, "comments": 1, "views": 14000 }
+      ]
+    }
+  ],
+  "adMessagingTrends": {
+    "intro": "These campaigns collectively reflect the industry's shift toward emotional storytelling — celebrating personal freedom, championing convenience action, and honoring the beauty of family responsibility. Together, they position insurance not as a financial product, but as an enabler of dreams, security, and love.",
+    "campaigns": [
+      { "brand": "SBI Life",          "campaignName": "Apne liye, Apno ke liye", "tagline": "For yourself, for your loved ones", "summary": "Securing your family's future frees you to chase your own dreams, guilt-free. SBI Life, your partner in living fully while keeping your promises." },
+      { "brand": "HDFC Life",         "campaignName": "Kal ka Kya Plan",          "tagline": "Plan for Tomorrow",                 "summary": "Buying life insurance is now simple, online, and expert-supported. Protect your family from the comfort of home. Act today, for a better tomorrow." },
+      { "brand": "ICICI Prudential",  "campaignName": "Unfinished",               "tagline": "Zimmedari Lage Pyaari",             "summary": "No child's dream should go unfinished. ICICI Prudential stands by families, turning responsibility into a beautiful, loving promise." }
+    ]
+  },
+  "orm": {
+    "headlineMonth": "April 2026",
+    "intro": "We maintain a monthly ORM tracker to monitor, flag, and respond to brand conversations — escalating red alerts and ensuring timely action between our team and Ageas.",
+    "platformShare": [
+      { "platform": "Instagram", "sharePct": 42.6 },
+      { "platform": "Facebook",  "sharePct": 31.7 },
+      { "platform": "LinkedIn",  "sharePct": 16.8 },
+      { "platform": "YouTube",   "sharePct": 8.9 }
+    ],
+    "platformDetail": [
+      { "platform": "Facebook",  "keyEnquiries": "Policy plans (ULIPs like ProGrow), claims, servicing delays, financial security queries", "negativeCommentsRange": "12-15%", "positiveCommentsRange": "55-60%" },
+      { "platform": "Instagram", "keyEnquiries": "Emotional storytelling, brand campaigns, life advice content, premium product awareness",  "negativeCommentsRange": "8-10%",  "positiveCommentsRange": "68-72%" },
+      { "platform": "LinkedIn",  "keyEnquiries": "Leadership updates, partnerships, employer branding, industry representation",              "negativeCommentsRange": "2-4%",   "positiveCommentsRange": "80-85%" },
+      { "platform": "YouTube",   "keyEnquiries": "Product education, financial awareness, brand films",                                       "negativeCommentsRange": "5-7%",   "positiveCommentsRange": "63-67%" }
+    ],
+    "summary": "April 2026 sustained strong brand sentiment across platforms, with Instagram emerging as the key engagement hub. However, Facebook continues to highlight service-related gaps, indicating the need for improved ORM responsiveness and stronger conversion strategies from high-engagement platforms.",
+    "bullets": [
+      "Instagram strengthened its position as the primary engagement driver, fueled by emotional storytelling and relatable life narratives.",
+      "Facebook remained product and service-heavy, with conversations largely centered around ULIPs, claims, and policy servicing.",
+      "LinkedIn saw incremental growth in brand credibility, driven by leadership and industry-level updates.",
+      "YouTube continued to support educational storytelling, but with limited interaction compared to Instagram.",
+      "Overall sentiment remained strongly positive, but recurring service-related concerns highlight the need for faster response systems.",
+      "Opportunity: Convert high Instagram engagement into lead generation funnels, currently under-leveraged."
+    ]
+  },
+  "marketMoves": [
+    {
+      "title": "IRDAI Mandates Ind AS Adoption (Accounting Reform)",
+      "label": "ACCOUNTING REFORM",
+      "whatHappened": "IRDAI implemented Indian Accounting Standards (Ind AS) for insurers starting April 1, 2026, with parallel reporting requirements for transition.",
+      "whyItMatters": "Brings global transparency and comparability in financial reporting. Forces insurers to rethink profitability, product pricing, and disclosures.",
+      "keyTakeaway": "Shift from opaque, product-led selling to financial transparency and trust-led competition."
+    },
+    {
+      "title": "LIC Launches MyLIC + Super Sales Saathi Apps Under ₹600 Crore Project DIVE",
+      "label": "DIGITAL TRANSFORMATION",
+      "whatHappened": "LIC launched two apps under its ₹600 crore Project DIVE — MyLIC for customers (claims, payments, servicing) and Super Sales Saathi for its 1.48 million agents. WhatsApp, SEO, and MarTech personalization are now live.",
+      "whyItMatters": "LIC is no longer a digital laggard. Private insurers' \"better UX\" edge is eroding fast.",
+      "keyTakeaway": "The differentiator can no longer be just a smoother app — it has to be smarter personalization, faster claims, and deeper relationships."
+    },
+    {
+      "title": "The \"Living Benefits\" Shift (Under-40s)",
+      "label": "CONSUMER SHIFT",
+      "whatHappened": "In April 2026, consumer data from the Capgemini report revealed that 67% of insurance buyers under 40 now prioritize \"Living Benefits\" (milestone payouts, wellness-linked incentives, and survival benefits) over traditional death-only protection.",
+      "whyItMatters": "The under-40 segment values authenticity and peer-to-peer validation.",
+      "keyTakeaway": "Use this opportunity to target the under-40 segment with living-benefit-led propositions they aspire to."
+    }
+  ],
+  "mediaEngagement": [
+    { "brand": "ICICI Prudential Life Insurance", "campaignName": "Life Unscripted", "significance": "Life Unscripted is a digital-led brand campaign and chat show series by ICICI Prudential Life Insurance designed to move beyond traditional insurance narratives by focusing on real-life conversations about financial freedom, responsibility, and planning for the unexpected." },
+    { "brand": "Aditya Birla Sun Life Insurance", "campaignName": "Ye Akela Hi Kaafi Hai", "significance": "The contest centers on the hashtag #YeAkelaHiKaafiHai. It encourages people to recognize and celebrate the one person who \"always shows up\" and handles everything without needing a cape. Think of a person in your life who acts as a pillar of support and mention them in comments by writing a note for them. 5 winners stand a chance to win hampers worth ₹5,000 each!" },
+    { "brand": "Tata AIA", "campaignName": "Consumer Speak", "significance": "The \"Consumer Speak\" initiative is a core part of Tata AIA Life Insurance's broader strategy to shift insurance from a \"serious, dry transaction\" to a relatable, trust-driven conversation. While it encompasses various testimonials, its most recent and prominent iteration is the hyperlocal 25th-anniversary campaign launched in early 2026." }
+  ],
+  "upcomingPriorities": {
+    "windowLabel": "May - June '26",
+    "leftMonth": "May",
+    "rightMonth": "June",
+    "rows": [
+      { "lane": "HERO",    "leftItems": ["FY 27 Marketing Plan Finalisation and presentation to Senior Management", "Website Home Page"], "rightItems": ["Category Campaign"] },
+      { "lane": "HUB",     "leftItems": ["Website & Digital Workshop", "Gamification on Digital"], "rightItems": ["Federal Bank & Other Partnership Campaign"] },
+      { "lane": "HYGIENE", "leftItems": ["Brand Compliance Guidelines", "Social Media Calendar"], "rightItems": ["YouTube strategy", "Instagram for agent recruitment"] }
+    ]
+  }
+}

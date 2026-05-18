@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "slug": "2026-03",
+    "month": "March",
+    "year": 2026,
+    "fullTitle": "The March Marketing Report",
+    "publishedAt": "2026-04-01",
+    "coverTagline": "Promises In Action"
+  },
+  "socialPerformance": {
+    "platforms": [
+      { "platform": "Facebook",  "followers": 119220, "netChange": -90 },
+      { "platform": "Instagram", "followers": 13547,  "netChange": 1347 },
+      { "platform": "LinkedIn",  "followers": 57417,  "netChange": 404 },
+      { "platform": "YouTube",   "followers": 20900,  "netChange": 9600 }
+    ],
+    "reach": { "value": 10000000, "label": "People Reached" },
+    "views": { "value": 71000000, "label": "Views over Facebook, Instagram & YouTube" },
+    "metroSplit": [
+      { "city": "Mumbai",    "sharePct": 5.2 },
+      { "city": "Kolkata",   "sharePct": 3.1 },
+      { "city": "Delhi",     "sharePct": 3.0 },
+      { "city": "Bangalore", "sharePct": 2.0 }
+    ],
+    "commentary": {
+      "headline": "LinkedIn Leads Growth Momentum; Instagram Stable, Facebook Needs Strategic Reset",
+      "youtube": "Emerged as the strongest growth driver in March, adding the highest number of net followers. The platform continues to benefit from high video discoverability, making it the primary channel for accelerated audience expansion.",
+      "fbIgLinkedIn": "Facebook: Experienced a decline in net followers during the period, indicating reduced audience traction compared to other platforms. Instagram: The platform is demonstrating a positive trajectory in follower growth, indicating strong user intent and increasing audience affinity towards the brand."
+    }
+  },
+  "calendar": {
+    "categories": [
+      { "id": "awareness",  "label": "Awareness Topical",   "color": "#E8B4C8" },
+      { "id": "launch",     "label": "Launch (Print + OOH)","color": "#F5D9D2" },
+      { "id": "product",    "label": "Product Campaigns",   "color": "#A8D5E8" },
+      { "id": "brandfilm",  "label": "Brand & Logo Film",   "color": "#3D2B5E" },
+      { "id": "thought",    "label": "Thought Leadership",  "color": "#B8A5D8" },
+      { "id": "cultural",   "label": "Cultural Topical",    "color": "#8B2A2A" }
+    ],
+    "planned": [
+      { "date": "2026-03-01", "categoryId": "awareness", "title": "Third Gesture",                  "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-04", "categoryId": "cultural",  "title": "Happy Holi",                     "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-08", "categoryId": "cultural",  "title": "International Women's Day",      "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-10", "categoryId": "brandfilm", "title": "Brand Transformation Film",      "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-12", "categoryId": "product",   "title": "Young Star Plus Plan",            "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-16", "categoryId": "thought",   "title": "Employee Engagement Video",       "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-19", "categoryId": "cultural",  "title": "Gudi Padwa",                       "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-22", "categoryId": "thought",   "title": "Jude's Lens on Simplifying Insurance", "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-24", "categoryId": "awareness", "title": "Content Bank Images",              "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-25", "categoryId": "launch",    "title": "Metro Branding",                   "platforms": ["facebook","instagram","linkedin"] }
+    ],
+    "deployed": [
+      { "date": "2026-03-04", "categoryId": "cultural",  "title": "Happy Holi",                  "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-08", "categoryId": "awareness", "title": "International Women's Day",   "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-10", "categoryId": "brandfilm", "title": "Brand Transformation Film",   "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-18", "categoryId": "launch",    "title": "Metro Branding Post",         "platforms": ["linkedin"] },
+      { "date": "2026-03-19", "categoryId": "cultural",  "title": "Gudi Padwa",                   "platforms": ["facebook","instagram","linkedin"] },
+      { "date": "2026-03-21", "categoryId": "cultural",  "title": "Eid Mubarak",                  "platforms": ["facebook","instagram","linkedin"] }
+    ]
+  },
+  "internalComms": [
+    { "title": "Corporate AV",   "subtitle": "Internal video", "description": "Corporate audiovisual asset featuring Mumbai skyline at golden hour." },
+    { "title": "Corporate Deck", "subtitle": "Internal presentation", "description": "The global strength that backs our goal — Ageas at a glance: 47M customers worldwide, 14 countries, €17.1bn revenue, 50,000+ employees, 300+ AI projects. India financials: AUM ₹20,181 Cr; GWP ₹3,073 Cr; NBP ₹1,338 Cr; Net Profit ₹86 Cr; Solvency 270%; Claim Settlement 100%; 19.71 Lakh+ policies issued." }
+  ],
+  "competitorBenchmark": {
+    "facebook": [
+      { "name": "PNB MetLife",            "followers": 1000000, "pageLikes": 1000000, "pageLikesChange": 2000, "contentCount": 15, "tier": "leader" },
+      { "name": "Tata AIA Life",          "followers": 509000,  "pageLikes": 489000,  "pageLikesChange": 198,  "contentCount": 40, "tier": "strong" },
+      { "name": "Kotak Life Insurance",   "followers": 346700,  "pageLikes": 346000,  "pageLikesChange": 78,   "contentCount": 22, "tier": "mid" },
+      { "name": "Aditya Birla Capital",   "followers": 133000,  "pageLikes": 132000,  "pageLikesChange": 51,   "contentCount": 0,  "tier": "weak" },
+      { "name": "Ageas Federal",          "followers": 119200,  "pageLikes": 119000,  "pageLikesChange": 6,    "contentCount": 9,  "tier": "lagging" }
+    ],
+    "instagram": [
+      { "name": "Tata AIA Life",          "followers": 146000, "followerChange": 2400, "contentCount": 44, "tier": "leader" },
+      { "name": "Kotak Life Insurance",   "followers": 135000, "followerChange": 897,  "contentCount": 32, "tier": "strong" },
+      { "name": "Aditya Birla Capital",   "followers": 45000,  "followerChange": -124, "contentCount": 24, "tier": "mid" },
+      { "name": "PNB MetLife",            "followers": 25000,  "followerChange": 1000, "contentCount": 22, "tier": "weak" },
+      { "name": "Ageas Federal",          "followers": 13600,  "followerChange": 288,  "contentCount": 9,  "tier": "lagging" }
+    ],
+    "linkedinYoutube": [
+      { "name": "Tata AIA Life",        "linkedinSubs": 222000, "youtubeSubs": 41000, "tier": "leader" },
+      { "name": "Kotak Life Insurance", "linkedinSubs": 241000, "youtubeSubs": 33000, "tier": "strong" },
+      { "name": "Aditya Birla Capital", "linkedinSubs": 151000, "youtubeSubs": 6330,  "tier": "mid" },
+      { "name": "PNB MetLife",          "linkedinSubs": 113000, "youtubeSubs": 15700, "tier": "weak" },
+      { "name": "Ageas Federal",        "linkedinSubs": 57000,  "youtubeSubs": 11300, "tier": "lagging" }
+    ]
+  },
+  "competitorHighlights": [
+    {
+      "tier": "Leaders Defining the Category",
+      "tierColor": "#5B3F8E",
+      "summary": "LIC Life Insurance showcases constant companionship through its #Harpalapkesath campaign, while ICICI Prudential portrays personal responsibility as an act of love with #harzimmedarilagepyaari. Bajaj Life simplifies insurance concepts using #Samjhohogaya, whereas SBI Life Insurance utilises \"The Liberating Mindset Podcast\" to integrate financial planning into broader life discussions.",
+      "items": [
+        { "brand": "LIC Life Insurance",  "hashtag": "#Harpalapkesath",  "likes": 611, "comments": 20, "views": 71300 },
+        { "brand": "ICICI Prudential",    "hashtag": "#harzimmedarilagepyaari", "likes": 78,  "comments": 3,  "views": 14300 },
+        { "brand": "Bajaj Life",          "hashtag": "Life Insurance made easy #Samjhohogaya", "likes": 112, "comments": 0, "views": 9000 },
+        { "brand": "SBI Life Insurance",  "hashtag": "The Liberating Mindset Podcast", "likes": 399, "comments": 5, "views": 27300 }
+      ]
+    },
+    {
+      "tier": "Leaders in Consumer Minds",
+      "tierColor": "#7DC4E8",
+      "summary": "HDFC Life Insurance emphasizes self-worth and asset protection through #YouMatter, while Generali Central Insurance champions financial equity with its #HappyWomen'sPay initiative. Aditya Birla Sun Life focuses on specialized female-centric coverage with #herinsurance, as Star Union Dai-ichi Life celebrates the strength and independence of the modern woman through \"Aaj ki naari\".",
+      "items": [
+        { "brand": "HDFC Life",             "hashtag": "#YouMatter / #ProtectWhatYouBuild", "likes": 34500, "comments": 135, "views": 1600000 },
+        { "brand": "Generali Central",      "hashtag": "#Happy Women's Pay",        "likes": 1132,  "comments": 33,  "views": 3300000 },
+        { "brand": "Aditya Birla Sun Life", "hashtag": "#herinsurance",             "likes": 2887,  "comments": 15,  "views": 174000 },
+        { "brand": "Star Union Dai-ichi",   "hashtag": "Aaj ki naari",              "likes": 1063,  "comments": 11,  "views": 352000 }
+      ]
+    },
+    {
+      "tier": "Our Playground of Four",
+      "tierColor": "#3D2B5E",
+      "summary": "Axis Max Life celebrates women as pillars of trust through #Sheisthebharosa, while Tata AIA marks 25 years of protection with a hyper-local billboard campaign. Kotak Life leverages the IPL energy with an RCB partnership focused on resilience, whereas PNB Life promotes early retirement readiness through their #Alwaysreadyforlife initiative.",
+      "items": [
+        { "brand": "Axis Max Life", "hashtag": "#Sheisthebharosa",                                "likes": 299, "comments": 19, "views": 29600 },
+        { "brand": "Tata AIA",      "hashtag": "#TataAIA25Years / #Spotthebillboard",            "likes": 61100, "comments": 11, "views": 1900000 },
+        { "brand": "Kotak Life",    "hashtag": "Kotak X RCB — #HauslaBarkarar, Jeetenge ek aur baar", "likes": 258000, "comments": 551, "views": 3300000 },
+        { "brand": "PNB Life",      "hashtag": "#PNBMetLife / #Alwaysreadyforlife",              "likes": 77400, "comments": 326, "views": 4500000 }
+      ]
+    },
+    {
+      "tier": "Category Players to Consider",
+      "tierColor": "#F47B20",
+      "summary": "IndiaFirst Life uses relatable metaphors to simplify responsibilities, while Canara HSBC emphasizes the strength of long-term family promises through cinematic storytelling. Shriram Life focuses on bridging the awareness gap for essential protection for Women's Day, as Aviva Life integrates health-driven wellness into their financial security model.",
+      "items": [
+        { "brand": "IndiaFirst Insurance", "hashtag": "#Zimmadariyanhumsebaatein / #Halkalagega", "likes": 72,   "comments": 0, "views": 2000 },
+        { "brand": "Canara HSBC",          "hashtag": "#Promisesforever",                          "likes": 27000, "comments": 554, "views": 6200000 },
+        { "brand": "Shriram Life",         "hashtag": "#Bridgethegap",                             "likes": 314,  "comments": 2, "views": 13100 },
+        { "brand": "Aviva Life",           "hashtag": "#AvivaSmartVitals",                         "likes": 824,  "comments": 0, "views": 18200 }
+      ]
+    }
+  ],
+  "paidMedia": {
+    "title": "Digital Campaign Delivered",
+    "subtitle": "5.4M Impressions & 38K+ Clicks",
+    "rows": [
+      { "publisher": "Money Control",            "impressions": 1697739, "impressionDeliveryPct": 100.05, "reach": 557084,   "frequency": 3, "clicks": 4596,  "ctr": 0.27, "clickDeliveryPct": 67.71 },
+      { "publisher": "Times of India",           "impressions": 2167778, "impressionDeliveryPct": 100.65, "reach": 1554627,  "frequency": 1, "clicks": 7926,  "ctr": 0.37, "clickDeliveryPct": 131.43 },
+      { "publisher": "CNBC TV18",                "impressions": 1020418, "impressionDeliveryPct": 102.04, "reach": 575584,   "frequency": 2, "clicks": 21936, "ctr": 2.15, "clickDeliveryPct": 877.44 },
+      { "publisher": "Inshorts (Interstitial Banner)", "impressions": 537145, "impressionDeliveryPct": 100.71, "reach": 114286, "frequency": 5, "clicks": 4190, "ctr": 0.78, "clickDeliveryPct": 98.20 }
+    ],
+    "total": { "impressions": 5423080, "impressionDeliveryPct": 100.24, "reach": 2801581, "clicks": 38648, "ctr": 0.89, "clickDeliveryPct": 133.54 }
+  },
+  "adMessagingTrends": {
+    "intro": "A quick overview of how leaders communicated in March via their ad campaigns. Turning career milestones into personal passions and securing a joyful retirement through smart, long-term financial planning. Challenging corporate tokenism by demanding equal pay for women. Empowering women with specialized protection at every life stage.",
+    "campaigns": [
+      { "brand": "PNB MetLife", "campaignName": "Always Ready for Life",  "tagline": "#AlwaysReadyForLife", "summary": "Promotes early retirement planning by offering a guaranteed income rate to ensure individuals have the financial freedom to pursue their personal passions." },
+      { "brand": "Generali Central Insurance", "campaignName": "Happy Women's Pay", "tagline": "Equal Pay > Symbolic Gestures", "summary": "Advocates for \"Equal Pay\" over symbolic Women's Day gifts, urging businesses to close the 35% gender pay gap and provide fair remuneration for the same work." },
+      { "brand": "Aditya Birla Sun Life", "campaignName": "Her Insurance", "tagline": "Protection at Every Life Stage", "summary": "A dedicated solution catering to women's specific life, health, and retirement goals. Comprehensive protection with benefits like maternity support, critical illness coverage and guaranteed long-term income." }
+    ]
+  },
+  "orm": {
+    "headlineMonth": "March 2026",
+    "intro": "We maintain a monthly ORM tracker to monitor, flag, and respond to brand conversations — escalating red alerts and ensuring timely action between our team and Ageas.",
+    "platformShare": [
+      { "platform": "Instagram", "sharePct": 41 },
+      { "platform": "Facebook",  "sharePct": 32 },
+      { "platform": "LinkedIn",  "sharePct": 18 },
+      { "platform": "YouTube",   "sharePct": 9 }
+    ],
+    "platformDetail": [
+      { "platform": "Facebook",  "keyEnquiries": "Claims status, servicing delays, escalation requests",   "negativeCommentsRange": "11-14%", "positiveCommentsRange": "56-60%" },
+      { "platform": "Instagram", "keyEnquiries": "Premium queries, product understanding, agent requests","negativeCommentsRange": "9-10%",  "positiveCommentsRange": "65-68%" },
+      { "platform": "LinkedIn",  "keyEnquiries": "Employer branding, corporate updates, leadership content","negativeCommentsRange": "2-3%",   "positiveCommentsRange": "78-83%" },
+      { "platform": "YouTube",   "keyEnquiries": "Product education, policy comparisons, benefit queries","negativeCommentsRange": "5-7%",   "positiveCommentsRange": "62-66%" }
+    ],
+    "summary": "March 2026 continued to reflect strong brand trust and steady positive sentiment across platforms, with enquiry-driven engagement remaining high. However, persistent response delays — especially on Instagram and Facebook — continue to create friction, reinforcing the need for structured response SLAs and faster escalation mechanisms.",
+    "bullets": [
+      "Instagram remained the largest driver of intent-led engagement, with consistent growth in premium and product-related enquiries.",
+      "Facebook continued to be the primary reputation risk channel, with servicing and claims-related dissatisfaction slightly increasing.",
+      "LinkedIn strengthened further as a brand-safe platform, with the highest positive sentiment driven by corporate credibility and employer branding.",
+      "YouTube remained a low-volume but high-intent platform, with informational queries indicating deeper consideration but limited response handling.",
+      "Delayed or unanswered responses across platforms continue to signal missed lead conversion opportunities, despite overall low negative sentiment."
+    ]
+  },
+  "marketMoves": [
+    {
+      "title": "New Market Entrants: IRDAI Licenses Allianz Jio Reinsurance and Kiwi General Insurance",
+      "label": "NEW ENTRANTS IN THE MARKET",
+      "whatHappened": "IRDAI approved two new insurers — Allianz Jio Reinsurance (JV between Jio Financial & Allianz Europe) and Kiwi General Insurance — to commence operations in India.",
+      "whyItMatters": "Allianz Jio's entry brings global expertise + Jio's digital muscle, raising the competitive bar on distribution and tech. More players means more pressure on customer acquisition and partnerships.",
+      "keyTakeaway": "India's insurance pie is growing fast — but so is the competition. Ageas Federal must move quicker on differentiation before global giants with deeper pockets dominate the space."
+    },
+    {
+      "title": "Tata AIA Life Marks 25 Years With Hyperlocal Campaign Celebrating Urban Evolution",
+      "label": "HERITAGE AND LONGEVITY IN CONSUMER MINDS",
+      "whatHappened": "Tata AIA completed 25 years of operations in 2026. Rather than running a generic anniversary ad, they chose hyperlocal storytelling to deepen emotional resonance with audiences city by city.",
+      "whyItMatters": "Tata AIA has effectively used its age as an asset, turning longevity into an emotional differentiator. Ageas Federal has a compelling heritage story of its own that remains largely underleveraged on social media.",
+      "keyTakeaway": "Heritage and longevity are powerful trust signals in insurance — and they can be made emotionally compelling, not just factual."
+    },
+    {
+      "title": "Axis Max Life Insurance — App-First Digital Campaign",
+      "label": "APP-FIRST DIGITAL CAMPAIGN",
+      "whatHappened": "Max Life Insurance launched a new campaign putting its app at the centre of customer conversations. The campaign, which started on March 20, 2026, aims to increase app downloads and policy sales by 20% in the next quarter.",
+      "whyItMatters": "This campaign is a direct signal that competitors are aggressively building direct digital relationships with customers — bypassing intermediaries.",
+      "keyTakeaway": "The app is the new branch. Competitors are investing heavily in making their digital platforms the primary customer engagement channel, backed by social media advertising and financial incentives."
+    },
+    {
+      "title": "LIC Launches Special Campaign to Revive Lapsed Policies",
+      "label": "RETENTION MARKETING",
+      "whatHappened": "LIC's revival campaign served both tactical and strategic goals. It helped recover lost revenue and improve persistency ratios by reviving lapsed policies at a lower cost than acquiring new customers.",
+      "whyItMatters": "LIC's revival campaign is a reminder that retention marketing is just as important as acquisition — and is often more cost-efficient.",
+      "keyTakeaway": "Retention-focused content that speaks to existing policyholders, not just new prospects."
+    }
+  ],
+  "mediaEngagement": [
+    { "brand": "Axis Max Life Insurance", "campaignName": "Gen Z Gets Real With Money", "significance": "The Axis Max Life Insurance \"Gen-Z Gets Real with Money\" initiative is a strategic brand-affinity play designed to bridge the gap between traditional insurance and younger Indian earners. By leveraging popular content creators like Dharna Durga and Aditya \"Kullu,\" the campaign replaces corporate jargon with relatable \"roundtable\" conversations about spending, family, and financial impact. Ultimately, the brand is attempting to humanize itself and reframe life insurance as a tool for protecting modern lifestyles and loved ones, rather than just a legacy financial product." },
+    { "brand": "ICICI Prudential Life", "campaignName": "Policy Decoded", "significance": "The campaign centers on a quirky protagonist, Detective Cover Kumar, a self-styled private investigator who is \"on the case\" to uncover the truth about people's financial preparedness. The campaign is a digital initiative by ICICI Prudential Life Insurance that leverages humor to simplify the complexities of insurance." },
+    { "brand": "Canara HSBC", "campaignName": "Promises Forever", "significance": "The campaign is built on the insight that while Indian families are emotionally close and share almost every detail of their daily lives, they often maintain a \"silence\" around financial matters. The core objective is to move beyond the emotional sentiment of a \"promise\" and turn it into a practical, shared responsibility. The campaign features a series of digital films and YouTube Shorts that showcase four real-life families participating in a guided experiment." },
+    { "brand": "SBI Life", "campaignName": "The Liberating Mindset Podcast", "significance": "The \"The Liberating Mindset\" podcast is a recent digital-first campaign launched by SBI Life Insurance in March 2026. The series is designed to bridge the gap between financial responsibility and personal ambition, specifically targeting Millennials and Gen Z in India. The campaign moves away from traditional \"fear-based\" insurance marketing. Instead, it positions life insurance (specifically Term Insurance) as an enabling tool that provides the \"mental liberation\" needed to take risks and chase big dreams." }
+  ],
+  "upcomingPriorities": {
+    "windowLabel": "April - May '26",
+    "leftMonth": "April",
+    "rightMonth": "May",
+    "rows": [
+      { "lane": "HERO",    "leftItems": ["FY 27 Marketing Plan Finalisation and presentation to Senior Management"], "rightItems": ["Category Campaign"] },
+      { "lane": "HUB",     "leftItems": ["Website & Digital Workshop", "Gamification on Digital"], "rightItems": ["Federal Bank & Other Partnership Campaign"] },
+      { "lane": "HYGIENE", "leftItems": ["Brand Compliance Guidelines", "Social Media Calendar"], "rightItems": ["YouTube strategy", "Instagram for agent recruitment"] }
+    ]
+  }
+}
